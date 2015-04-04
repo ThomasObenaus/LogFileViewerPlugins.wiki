@@ -1,4 +1,4 @@
 # Wiki for the LogFileViewer plugins
 
 ## Available plugins
-* Console
+* [Console](https://github.com/ThomasObenaus/LogFileViewerPlugins/wiki/Console-Plugin)
