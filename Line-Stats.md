@@ -32,3 +32,5 @@ Attention the filter is assumed to be **case sensitive** (e.g. the filter _'Hell
 
 To delete one or multiple filters you simply have to select the filters to be deleted and press the **_[-]_** button.
 
+### Define a clock
+![Define a clock](https://github.com/ThomasObenaus/LogFileViewerPlugins/blob/master/misc/linestats/wiki/wiki_define_clock.png)
