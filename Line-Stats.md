@@ -34,3 +34,5 @@ To delete one or multiple filters you simply have to select the filters to be de
 
 ### Define a clock
 ![Define a clock](https://github.com/ThomasObenaus/LogFileViewerPlugins/blob/master/misc/linestats/wiki/wiki_define_clock.png)
+
+Since some log-files contain log-lines printed from different sources with time-stamps of different clocks 
