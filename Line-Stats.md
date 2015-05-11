@@ -24,6 +24,11 @@ For adding a new filter you simply have to type a regular expression into the te
 To define a filter you can specify a **regular expression**. You don't have to add a trailing and leading 'any-caharacter' ('.*')
 * filter 'ello wo' matches 'Hello world', 'hello world' and 'hello wolve'
 * filter 'Clock: [0-9][0-9]:[0-9][0-9]' matches 'Clock: 09:30' and 'Clock: 19:30' but NOT 'Clock: 9:30'
+
 Attention the filter is assumed to be **case sensitive** (e.g. the filter _'Hello'_ matches 'Hello world' but NOT 'hello world').
+
+### Delete a filter
+![Delete a filter](https://github.com/ThomasObenaus/LogFileViewerPlugins/blob/master/misc/linestats/wiki/wiki_delete_filter.png)
+
 
 
