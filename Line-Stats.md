@@ -30,5 +30,5 @@ Attention the filter is assumed to be **case sensitive** (e.g. the filter _'Hell
 ### Delete a filter
 ![Delete a filter](https://github.com/ThomasObenaus/LogFileViewerPlugins/blob/master/misc/linestats/wiki/wiki_delete_filter.png)
 
-
+To delete one or multiple filters you simply have to select the filters to be deleted and press the **_[-]_** button.
 
