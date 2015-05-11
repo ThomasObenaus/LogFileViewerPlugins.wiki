@@ -18,3 +18,10 @@ This small plugin is dedicated for counting the occurrence of log-lines. The use
 ### Add a new filter
 ![Add a new filter](https://github.com/ThomasObenaus/LogFileViewerPlugins/blob/master/misc/linestats/wiki/wiki_addfilter.png)
 
+For adding a new filter you simply have to type a regular expression into the text-field show in the image above and press the **_[+]_** or enter. After adding a filter each log-line matching the specified regular expression will be counted and applied to this filter. 
+
+#### Filter
+To define a filter you can specify a regular expression. Attention the filter is assumed to be **case sensitive**.
+
+
+
